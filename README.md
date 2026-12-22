@@ -13,8 +13,11 @@ A binaural headphone test with an interactive map of the head and body. Put on h
 - Birds that fly around and above your head, with audible wing beats
 - A clock with 60 marks, one tick every 6 degrees
 - Sounds that enter one ear, cross the skull and leave through the other
-- People all around you in a crowd, at a disco and at a family table, each at one of 60 marks, with a live view from above
+- Nine situations around you, each with a live view from above: city, mother and child in traffic, dog and cyclist, forest, concert hall, crowd, disco, family table and horror
+- A child who runs and shouts around the clock
 - Ten points on the skull, each at 40, 80 and 120 cm
+
+> The horror scene goes completely silent and then plays a sudden loud sound.
 
 Tap any point, direction or clock mark to hear it.
 
@@ -23,8 +26,9 @@ Tap any point, direction or clock mark to hear it.
 | File | Purpose |
 |---|---|
 | `index.html` | English page |
-| `test360-en-part1.mp3` to `part4` | English audio, 5:33, split into four parts that the page joins |
+| `1-conversation.mp3` to `6-ten-points.mp3` | English audio, 5:33, one file per chapter |
 | `people-en.mp3` | Crowd, disco and family table scenes |
+| `places-en.mp3` | City, concert hall, traffic, forest, dog and cyclist, running child and horror scenes |
 | `pl/` | Polish page and audio, 5:33 |
 | `cover.jpg` | Cover image |
 
@@ -36,10 +40,10 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000`.
 
-To get one audio file, join the parts:
+To get one audio file, join the chapters:
 
 ```bash
-cat test360-en-part*.mp3 > test360-en.mp3
+cat [1-6]-*.mp3 > test360-en.mp3
 ```
 
 ## How the sound is made
