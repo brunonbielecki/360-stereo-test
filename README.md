@@ -8,7 +8,9 @@ A binaural headphone test with an interactive map of the head and body. Put on h
 
 - A conversation from eight directions around you
 - A person who walks up from 120 to 40 cm, strolls, jumps and rides a bicycle
-- Sounds from the ground to the sky, and a cricket that moves from your palm to your ear
+- Sounds from the ground up, and a cricket that moves from your palm to your ear
+- A storm with seven lightning strikes from different sides
+- Birds that fly around and above your head, with audible wing beats
 - A clock with 60 marks, one tick every 6 degrees
 - Sounds that enter one ear, cross the skull and leave through the other
 - Ten points on the skull, each at 40, 80 and 120 cm
@@ -20,8 +22,8 @@ Tap any point, direction or clock mark to hear it.
 | File | Purpose |
 |---|---|
 | `index.html` | English page |
-| `test360-en-part1.mp3` to `part4` | English audio, 6:35, split into four parts that the page joins |
-| `pl/` | Polish page and audio, 6:36 |
+| `test360-en-part1.mp3` to `part4` | English audio, 5:33, split into four parts that the page joins |
+| `pl/` | Polish page and audio, 5:33 |
 | `cover.jpg` | Cover image |
 
 The page is a single HTML file with no build step. It loads its audio with `fetch`, so open it through a web server, not by double-clicking the file. To run it locally:
