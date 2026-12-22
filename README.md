@@ -15,7 +15,7 @@ A binaural headphone test with an interactive map of the head and body. Put on h
 - Sounds that enter one ear, cross the skull and leave through the other
 - Ten points on the skull, each at 40, 80 and 120 cm
 
-Tap any point, direction or clock mark to hear it.
+Tap any point, direction or clock mark to hear it. Then play the guessing game: ten sounds from random places, a score out of ten, and a hint about what you mix up. A quick check first makes sure your headphones are on the right way.
 
 ## Files
 
@@ -23,6 +23,7 @@ Tap any point, direction or clock mark to hear it.
 |---|---|
 | `index.html` | English page |
 | `test360-en-part1.mp3` to `part4` | English audio, 5:33, split into four parts that the page joins |
+| `quiz.mp3` | Sounds for the guessing game and the headphone check |
 | `pl/` | Polish page and audio, 5:33 |
 | `cover.jpg` | Cover image |
 
