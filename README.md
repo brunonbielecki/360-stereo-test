@@ -48,7 +48,7 @@ cat [1-6]-*.mp3 > test360-en.mp3
 
 ## How the sound is made
 
-Each sound is filtered with measured head-related transfer functions, then placed in a simulated room with early reflections. Sounds inside the head skip the room and are mixed as muffled mono. Front, back, up and down depend on the shape of your own ears, so they are harder to tell apart than left and right.
+Each sound is filtered with measured head-related transfer functions, then mixed dry and close, like in a film, with only a trace of room sound. Background sounds dip while someone speaks. Sounds inside the head are mixed as muffled mono. Front, back, up and down depend on the shape of your own ears, so they are harder to tell apart than left and right.
 
 ## Credits
 
