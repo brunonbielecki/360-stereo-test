@@ -29,8 +29,7 @@ Tap any point, direction or clock mark to hear it.
 | `1-conversation.mp3` to `6-ten-points.mp3` | English audio, 5:33, one file per chapter |
 | `people-en.mp3` | Crowd, disco and family table scenes |
 | `places-en.mp3` | City, concert hall, traffic, forest, dog and cyclist, running child and horror scenes |
-| `band.mp3` | Inside the band scene, no words, used by both languages |
-| `pl/` | Polish page and audio, 5:33 |
+| `band.mp3` | Inside the band scene, no words |
 | `cover.jpg` | Cover image |
 
 The page is a single HTML file with no build step. It loads its audio with `fetch`, so open it through a web server, not by double-clicking the file. To run it locally:
