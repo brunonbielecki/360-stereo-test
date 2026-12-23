@@ -13,7 +13,7 @@ A binaural headphone test with an interactive map of the head and body. Put on h
 - Birds that fly around and above your head, with audible wing beats
 - A clock with 60 marks, one tick every 6 degrees
 - Sounds that enter one ear, cross the skull and leave through the other
-- Nine situations around you, each with a live view from above: city, mother and child in traffic, dog and cyclist, forest, concert hall, crowd, disco, family table and horror
+- Ten situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, forest, concert hall, crowd, disco, family table and horror
 - A child who runs and shouts around the clock
 - Ten points on the skull, each at 40, 80 and 120 cm
 
@@ -29,6 +29,7 @@ Tap any point, direction or clock mark to hear it.
 | `1-conversation.mp3` to `6-ten-points.mp3` | English audio, 5:33, one file per chapter |
 | `people-en.mp3` | Crowd, disco and family table scenes |
 | `places-en.mp3` | City, concert hall, traffic, forest, dog and cyclist, running child and horror scenes |
+| `band.mp3` | Inside the band scene, no words, used by both languages |
 | `pl/` | Polish page and audio, 5:33 |
 | `cover.jpg` | Cover image |
 
@@ -48,10 +49,11 @@ cat [1-6]-*.mp3 > test360-en.mp3
 
 ## How the sound is made
 
-Each sound is filtered with measured head-related transfer functions, then mixed dry and close, like in a film, with only a trace of room sound. Voices have no room sound at all: they are cleaned, compressed and placed by the difference between the two ears, like a radio voice close to the microphone. Background sounds dip while someone speaks. Sounds inside the head are mixed as muffled mono. Front, back, up and down depend on the shape of your own ears, so they are harder to tell apart than left and right.
+Each sound is filtered with measured head-related transfer functions, then mixed dry and close, like in a film, with only a trace of room sound. Voices have no room sound at all: they are cleaned, compressed and placed by the difference between the two ears, like a radio voice close to the microphone. Background sounds dip while someone speaks. Sounds inside the head are mixed as muffled mono. Front, back, up and down depend on the shape of your own ears, so they are harder to tell apart than left and right. Sounds behind you are aimed at neck height, with extra bass and a slow sway.
 
 ## Credits
 
 - Concept and production: UncleBrus
 - Head-related transfer functions: MIT KEMAR data set, Bill Gardner and Keith Martin, MIT Media Lab
+- Band scene: original composition, played with instrument samples from GeneralUser GS by S. Christian Collins
 - Voices and most sound effects: generated with ElevenLabs through Magnific
