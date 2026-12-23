@@ -13,7 +13,7 @@ A binaural headphone test with an interactive map of the head and body. Put on h
 - Birds that fly around and above your head, with audible wing beats
 - A clock with 60 marks, one tick every 6 degrees
 - Sounds that enter one ear, cross the skull and leave through the other
-- Ten situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, forest, concert hall, crowd, disco, family table and horror
+- Ten situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, a forest with an owl, a woodpecker and a herd of bison, concert hall, crowd, a live concert in front of the main stage, family table and horror
 - A child who runs and shouts around the clock
 - Ten points on the skull, each at 40, 80 and 120 cm
 
@@ -27,8 +27,10 @@ Tap any point, direction or clock mark to hear it.
 |---|---|
 | `index.html` | English page |
 | `1-conversation.mp3` to `6-ten-points.mp3` | English audio, 5:33, one file per chapter |
-| `people-en.mp3` | Crowd, disco and family table scenes |
-| `places-en.mp3` | City, concert hall, traffic, forest, dog and cyclist, running child and horror scenes |
+| `people-en.mp3` | Crowd and family table scenes |
+| `places-en.mp3` | City, concert hall, traffic, dog and cyclist, running child and horror scenes |
+| `concert-en.mp3` | Live concert scene |
+| `forest-en.mp3` | Forest scene |
 | `band.mp3` | Inside the band scene, no words |
 | `cover.jpg` | Cover image |
 
