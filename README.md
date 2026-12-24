@@ -32,7 +32,7 @@ Results from many different ears and headphones help most, especially for front,
 - In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera and a church organ
 - Ten points on the skull, each at 40, 80 and 120 cm
 - Suno prompts: seven prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song
-- A mixing desk for sound engineers: four songs in six tracks each, every instrument made separately so nothing bleeds into another track, or up to six audio files of your own, which never leave your device. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, and save your mix as WAV
+- A mixing desk for sound engineers: the seven songs made from the Suno prompts, each split into its tracks, or up to six audio files of your own, which never leave your device. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, and save your mix as WAV
 
 Every player has a position slider and buttons to go back or forward 10 seconds.
 
@@ -56,7 +56,7 @@ Tap any point, direction or clock mark to hear it.
 | `forest-en.mp3` | Forest scene |
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
 | `keep-en.mp3` | Keep It Running, the whole track with 360 effects in the transitions |
-| `desk-*.mp3` | Tracks for the mixing desk, loops of 29 to 44 seconds |
+| `desk-*.mp3` | Tracks for the mixing desk, loops of about 45 seconds |
 | `stage-*.mp3` | The twelve shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
 | `suno-prompts.md` | Suno prompts for 360 test songs |
@@ -89,7 +89,7 @@ Each sound is filtered with measured head-related transfer functions, then mixed
 - Band scene: original composition, played with instrument samples from GeneralUser GS by S. Christian Collins
 - "Turn Around Slowly": UncleBrus, made with Suno, placed around the listener from its separate tracks
 - "Keep It Running": UncleBrus, made with Suno; the 360 effects are added on top of the finished song
-- Songs on the mixing desk: composed for this page, played with GeneralUser GS samples by S. Christian Collins and with synthesized drums, bass and synths
+- Songs on the mixing desk: UncleBrus, made with Suno from the prompts on the page, split into tracks with the open BS-Roformer SW model by jarredou
 - Voices and most sound effects: generated with ElevenLabs through Magnific
 - Shows in front of the stage: generated with ElevenLabs through Magnific and with Google Gemini, then placed around the listener musician by musician
 
