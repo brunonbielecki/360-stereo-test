@@ -16,6 +16,7 @@ A binaural headphone test with an interactive map of the head and body. Put on h
 - A whole song, "Turn Around Slowly", with a baritone on your right, a falsetto on your left, drums and bass in front, and the rest of the band circling your head
 - Ten situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, a forest with an owl, a woodpecker and a herd of bison, concert hall, crowd, a live concert in front of the main stage, family table and horror
 - A child who runs and shouts around the clock
+- In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a Mexican band, a string quartet, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, flamenco, a highlander band and an a cappella quartet
 - Ten points on the skull, each at 40, 80 and 120 cm
 
 > The horror scene goes completely silent and then plays a sudden loud sound.
@@ -33,6 +34,7 @@ Tap any point, direction or clock mark to hear it.
 | `concert-en.mp3` | Live concert scene |
 | `forest-en.mp3` | Forest scene |
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
+| `stage-*.mp3` | The twelve shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
 | `cover.jpg` | Cover image |
 
