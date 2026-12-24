@@ -35,6 +35,10 @@ Results from many different ears and headphones help most, especially for front,
 
 Tap any point, direction or clock mark to hear it.
 
+## Make your own 360 song
+
+[Six Suno prompts](suno-prompts.md) for jazz, house, R&B, techno, electronic and drum & bass, ready to copy.
+
 ## Files
 
 | File | Purpose |
@@ -48,6 +52,7 @@ Tap any point, direction or clock mark to hear it.
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
 | `stage-*.mp3` | The sixteen shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
+| `suno-prompts.md` | Suno prompts for 360 test songs |
 | `cover.jpg` | Cover image |
 
 The page is a single HTML file with no build step. It loads its audio with `fetch`, so open it through a web server, not by double-clicking the file. To run it locally:
@@ -81,3 +86,4 @@ Each sound is filtered with measured head-related transfer functions, then mixed
 
 - Page code (`index.html`): [MIT](LICENSE). Use it, change it, build on it.
 - Audio and `cover.jpg`: free to play, download and share for listening tests, with credit to UncleBrus and a link to this page. For commercial use, ask first by opening an issue. Parts of the audio were made with AI tools and with the sources listed above, whose own terms also apply.
+- `suno-prompts.md`: free to use, change and share, with credit to UncleBrus.
