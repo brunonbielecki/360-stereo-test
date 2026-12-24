@@ -31,7 +31,7 @@ Results from many different ears and headphones help most, especially for front,
 - A child who runs and shouts around the clock
 - In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera and a church organ
 - Ten points on the skull, each at 40, 80 and 120 cm
-- Make your own 360 song: seven Suno prompts with copy buttons and an animation that shows where each part sits around the head, at the speed of the song
+- Suno prompts: seven prompts for your own 360 song, with a copy button for each field and one for everything, and an animation that shows where each part sits around the head, at the speed of the song
 - A mixing desk for sound engineers: four songs and three recordings (forest, storm, city) in six tracks each, or up to six audio files of your own, which never leave your device. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, and save your mix as WAV
 
 Every player has a position slider and buttons to go back or forward 10 seconds.
