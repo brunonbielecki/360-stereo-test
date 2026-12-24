@@ -4,6 +4,18 @@ A binaural headphone test with an interactive map of the head and body. Put on h
 
 ![Cover](cover.jpg)
 
+**Try it: https://brunonbielecki.github.io/360-stereo-test/**
+
+## Free to test
+
+The project is open and free. You need headphones or earbuds and a browser; nothing to install and no account.
+
+1. Open the page and play the opening test.
+2. Close your eyes and point at each sound before you look at the map.
+3. [Tell me how it sounds](https://github.com/brunonbielecki/360-stereo-test/issues/new?title=How%20it%20sounds%20on%20my%20headphones&body=%2A%2AHeadphones%20or%20earbuds%3A%2A%2A%0A%0A%2A%2ADevice%20and%20browser%3A%2A%2A%0A%0A%2A%2AWhat%20sounded%20real%20%28scene%20and%20place%29%3A%2A%2A%0A%0A%2A%2AWhat%20did%20not%20%28front%2C%20back%2C%20above%2C%20voices%2C%20music%29%3A%2A%2A%0A%0A%2A%2AOne%20thing%20to%20add%20or%20change%3A%2A%2A%0A): your headphones, what felt real and what did not. Sending feedback needs a free GitHub account.
+
+Results from many different ears and headphones help most, especially for front, back and above.
+
 ## What it does
 
 - A conversation from eight directions around you
@@ -63,3 +75,9 @@ Each sound is filtered with measured head-related transfer functions, then mixed
 - Band scene: original composition, played with instrument samples from GeneralUser GS by S. Christian Collins
 - "Turn Around Slowly": UncleBrus, made with Suno, placed around the listener from its separate tracks
 - Voices and most sound effects: generated with ElevenLabs through Magnific
+- Shows in front of the stage: generated with ElevenLabs through Magnific and with Google Gemini, then placed around the listener musician by musician
+
+## License
+
+- Page code (`index.html`): [MIT](LICENSE). Use it, change it, build on it.
+- Audio and `cover.jpg`: free to play, download and share for listening tests, with credit to UncleBrus and a link to this page. For commercial use, ask first by opening an issue. Parts of the audio were made with AI tools and with the sources listed above, whose own terms also apply.
