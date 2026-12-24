@@ -32,7 +32,7 @@ Results from many different ears and headphones help most, especially for front,
 - In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera and a church organ
 - Ten points on the skull, each at 40, 80 and 120 cm
 - Make your own 360 song: seven Suno prompts with copy buttons and an animation that shows where each part sits around the head, at the speed of the song
-- A mixing desk for sound engineers: six tracks from "Keep It Running" that you drag around the head, with faders, mute, solo, tone, room and spin, and a button that saves your mix as WAV
+- A mixing desk for sound engineers: four songs and three recordings (forest, storm, city) in six tracks each, or up to six audio files of your own, which never leave your device. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, and save your mix as WAV
 
 Every player has a position slider and buttons to go back or forward 10 seconds.
 
@@ -56,7 +56,7 @@ Tap any point, direction or clock mark to hear it.
 | `forest-en.mp3` | Forest scene |
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
 | `keep-en.mp3` | Keep It Running, the whole track with 360 effects in the transitions |
-| `desk-*.mp3` | Six tracks for the mixing desk, 43 seconds each |
+| `desk-*.mp3` | Tracks for the mixing desk, loops of 34 to 45 seconds |
 | `stage-*.mp3` | The twelve shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
 | `suno-prompts.md` | Suno prompts for 360 test songs |
