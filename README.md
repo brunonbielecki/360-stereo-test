@@ -26,6 +26,7 @@ Results from many different ears and headphones help most, especially for front,
 - A clock with 60 marks, one tick every 6 degrees
 - Sounds that enter one ear, cross the skull and leave through the other
 - A whole song, "Turn Around Slowly", with a baritone on your right, a falsetto on your left, drums and bass in front, and the rest of the band circling your head
+- A whole techno track, "Keep It Running": the music stays in front, and in nine transitions extra effects run around your head, with a rising sweep before the last big drop
 - Ten situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, a forest with an owl, a woodpecker and a herd of bison, concert hall, crowd, a live concert in front of the main stage, family table and horror
 - A child who runs and shouts around the clock
 - In front of the stage: you sit still while others perform. Sixteen shows, each with a live view of the stage and the sound: a singer with a guitar, a Mexican band, a string quartet, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, flamenco, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera, taiko drums and a church organ
@@ -37,7 +38,7 @@ Tap any point, direction or clock mark to hear it.
 
 ## Make your own 360 song
 
-[Six Suno prompts](suno-prompts.md) for jazz, house, R&B, techno, electronic and drum & bass, ready to copy.
+[Seven Suno prompts](suno-prompts.md) for jazz, house, R&B, techno, electronic and drum & bass, ready to copy. One of them is the prompt behind "Keep It Running", the techno track on the page.
 
 ## Files
 
@@ -50,6 +51,7 @@ Tap any point, direction or clock mark to hear it.
 | `concert-en.mp3` | Live concert scene |
 | `forest-en.mp3` | Forest scene |
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
+| `keep-en.mp3` | Keep It Running, the whole track with 360 effects in the transitions |
 | `stage-*.mp3` | The sixteen shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
 | `suno-prompts.md` | Suno prompts for 360 test songs |
@@ -79,6 +81,7 @@ Each sound is filtered with measured head-related transfer functions, then mixed
 - Head-related transfer functions: MIT KEMAR data set, Bill Gardner and Keith Martin, MIT Media Lab
 - Band scene: original composition, played with instrument samples from GeneralUser GS by S. Christian Collins
 - "Turn Around Slowly": UncleBrus, made with Suno, placed around the listener from its separate tracks
+- "Keep It Running": UncleBrus, made with Suno; the 360 effects are added on top of the finished song
 - Voices and most sound effects: generated with ElevenLabs through Magnific
 - Shows in front of the stage: generated with ElevenLabs through Magnific and with Google Gemini, then placed around the listener musician by musician
 

@@ -1,10 +1,10 @@
 # Suno prompts for 360 tests
 
-Six song prompts for [Suno](https://suno.com), one per genre. Each one is written so that its parts are easy to move around the listener's head later.
+Seven song prompts for [Suno](https://suno.com) in six genres. Each one is written so that its parts are easy to move around the listener's head later.
 
 **How to use them:** open Suno, choose the Advanced tab, then copy the styles, excluded styles and settings. Write your own lyrics, or let Suno write them.
 
-**Good to know:** Suno itself makes only left and right. Behind, above and full circles appear after the song is split into stems and mixed for headphones, as in [360 Stereo Test](https://brunonbielecki.github.io/360-stereo-test/).
+**Good to know:** Suno itself makes only left and right. Behind, above and full circles appear after the song is split into stems and mixed for headphones, as in [360 Stereo Test](https://brunonbielecki.github.io/360-stereo-test/). The other way is to keep the finished song as it is and add 360 effects on top, as in Keep It Running.
 
 New here? Start with **Compass**: the voice names a direction, so you hear at once if it is wrong.
 
@@ -14,6 +14,7 @@ New here? Start with **Compass**: the voice names a direction, so you hear at on
 | House | [Walk Around Me](#house-walk-around-me) | 124 |
 | R&B | [Either Side of You](#rb-either-side-of-you) | 88 |
 | Techno | [Compass](#techno-compass) | 132 |
+| Techno | [Keep It Running](#techno-keep-it-running) | 132 |
 | Electronic | [Low Orbit](#electronic-low-orbit) | 104 |
 | Drum & bass | [Round the Back](#drum--bass-round-the-back) | 174 |
 
@@ -88,6 +89,51 @@ crowd, audience, applause, mono, narrow stereo, lo-fi, choir, humming, moaning, 
 ```
 
 **Settings:** Weirdness 45, Style Influence 85, Variety Off, Vocal Gender Male, Duration 3:30
+
+## Techno: Keep It Running
+
+A finished track you can [hear on the page](https://brunonbielecki.github.io/360-stereo-test/). The music stays in front all the time, and the 360 effects appear only in the transitions, so the breaks and risers matter most here.
+
+**Styles**
+
+```text
+Techno, driving peak-time warehouse techno with vocals, 132 BPM, hard punchy four-on-the-floor mono kick, rumbling sub bass, crisp offbeat open hats, claps, metallic percussion, squelching acid synth line, dark synth stabs, long noise risers and sweeps, deep low male voice half spoken half sung, second light airy male falsetto answering on the hook, dry close radio-like vocals, big break and hard drop, DJ-friendly drum intro and outro, loud clean club master, very wide stereo
+```
+
+**Exclude styles**
+
+```text
+crowd, audience, applause, mono, lo-fi, choir, humming, moaning, sighing, echo on lead vocals, reverb on vocals, children's voices, trance melodies, pop ballad
+```
+
+**Lyrics box**
+
+These tags set the order of the parts and who sings. Paste them into the Lyrics field and put your own lines under the tags for the verses, the hook, the break and the hard drop.
+
+```text
+[Intro: kick, hats and percussion only, DJ-friendly]
+[Acid line enters]
+
+[Verse 1: deep low male voice]
+
+[Hook: low voice and falsetto trade lines]
+
+[Drop: full kick, bass and acid line]
+
+[Verse 2: deep low male voice]
+
+[Break: no kick, dark stabs and long riser]
+[Falsetto]
+[Deep low voice]
+[Falsetto]
+
+[Hard Drop: biggest, everything]
+
+[Outro: kick, hats and percussion only, DJ-friendly]
+[End]
+```
+
+**Settings:** Weirdness 38, Style Influence 88, Variety Off, Vocal Gender off, Duration 3:30
 
 ## Electronic: Low Orbit
 
