@@ -43,7 +43,7 @@ The "da da da" hook passes from the left ear to the right. Kick and bass must no
 **Styles**
 
 ```text
-House, insHouse, full club house track, 124 BPM, four-on-the-floor kick, punchy mono kick and deep rolling sub bass locked in the center, crisp claps on two and four, offbeat open hats, warm piano stabs bouncing left and right, filtered disco strings circling, deep bass-baritone male lead singer in a very low register hard right, light airy male falsetto hard left, dry close vocals, DJ-friendly drum intro and outro, loud polished club master
+House, full club house track, 124 BPM, four-on-the-floor kick, punchy mono kick and deep rolling sub bass locked in the center, crisp claps on two and four, offbeat open hats, warm piano stabs bouncing left and right, filtered disco strings circling, deep bass-baritone male lead singer in a very low register hard right, light airy male falsetto hard left, dry close vocals, DJ-friendly drum intro and outro, loud polished club master
 ```
 
 **Exclude styles**
