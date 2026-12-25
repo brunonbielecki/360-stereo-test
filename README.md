@@ -116,7 +116,9 @@ The trench scene is built from real recordings, cut, layered and placed around t
 | Explosions: [352143](https://freesound.org/s/352143/) | unfa | CC0 1.0 |
 | Explosion crack: [251617](https://freesound.org/s/251617/) | bmlake | CC BY 3.0 |
 | Distant front, a military exercise: [64647](https://freesound.org/s/64647/) | juskiddink | CC BY 4.0 |
-| Falling bombs: [479924](https://freesound.org/s/479924/) | craigsmith | CC0 1.0 |
+| Shells flying overhead: [486035](https://freesound.org/s/486035/), [675586](https://freesound.org/s/675586/) | craigsmith | CC0 1.0 |
+| Shells flying away: [184365](https://freesound.org/s/184365/) | qubodup | CC0 1.0 |
+| Groans and screams: [413181](https://freesound.org/s/413181/), [631835](https://freesound.org/s/631835/) | micahlg, tim.kahn | CC0 1.0, CC BY 4.0 |
 | Soldier shouts: [800876](https://freesound.org/s/800876/), [800874](https://freesound.org/s/800874/), [814226](https://freesound.org/s/814226/), [814223](https://freesound.org/s/814223/), [800860](https://freesound.org/s/800860/), [800863](https://freesound.org/s/800863/), [800866](https://freesound.org/s/800866/), [800868](https://freesound.org/s/800868/), [800872](https://freesound.org/s/800872/), [814222](https://freesound.org/s/814222/) | TyrantTim | CC0 1.0 |
 | "Go! Go! Go!" and "Move!": [402644](https://freesound.org/s/402644/), [458073](https://freesound.org/s/458073/) | theuncertainman | CC BY 4.0 |
 | Boots in mud: [548384](https://freesound.org/s/548384/) | Nox_Sound | CC0 1.0 |
@@ -126,4 +128,4 @@ The trench scene is built from real recordings, cut, layered and placed around t
 | Brass casings: [441809](https://freesound.org/s/441809/) | FST180081 | CC BY 4.0 |
 | Rifle bolt | DoctorBoomstick, via [CC-Sounds](https://github.com/Fris0uman/CDDA-Soundpacks) | CC BY 4.0 |
 
-Shell whooshes, bullet cracks and ringing ears are synthesized.
+Bullet cracks and ringing ears are synthesized.
