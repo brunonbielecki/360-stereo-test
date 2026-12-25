@@ -27,7 +27,7 @@ Results from many different ears and headphones help most, especially for front,
 - Sounds that enter one ear, cross the skull and leave through the other
 - A whole song, "Turn Around Slowly", with a baritone on your right, a falsetto on your left, drums and bass in front, and the rest of the band circling your head
 - A whole techno track, "Keep It Running": the music stays in front, and in nine transitions extra effects run around your head, with a rising sweep before the last big drop
-- Ten situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, a forest with an owl, a woodpecker and a herd of bison, concert hall, crowd, a live concert in front of the main stage, family table and horror
+- Eleven situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, a forest with an owl, a woodpecker and a herd of bison, concert hall, crowd, a live concert in front of the main stage, family table, a Second World War trench and horror
 - A child who runs and shouts around the clock
 - In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera and a church organ
 - Ten points on the skull, each at 40, 80 and 120 cm
@@ -36,7 +36,7 @@ Results from many different ears and headphones help most, especially for front,
 
 Every player has a position slider and buttons to go back or forward 10 seconds.
 
-> The horror scene goes completely silent and then plays a sudden loud sound.
+> The horror scene goes completely silent and then plays a sudden loud sound. The trench scene is a battlefield with gunfire, explosions and shouting: start at a low volume.
 
 Tap any point, direction or clock mark to hear it.
 
@@ -54,6 +54,7 @@ Tap any point, direction or clock mark to hear it.
 | `places-en.mp3` | City, concert hall, traffic, dog and cyclist, running child and horror scenes |
 | `concert-en.mp3` | Live concert scene |
 | `forest-en.mp3` | Forest scene |
+| `trench-en.mp3` | Trench scene |
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
 | `keep-en.mp3` | Keep It Running, the whole track with 360 effects in the transitions |
 | `desk-*.mp3` | Tracks for the mixing desk, loops of about 45 seconds |
@@ -98,3 +99,24 @@ Each sound is filtered with measured head-related transfer functions, then mixed
 - Page code (`index.html`): [MIT](LICENSE). Use it, change it, build on it.
 - Audio and `cover.jpg`: free to play, download and share for listening tests, with credit to UncleBrus and a link to this page. For commercial use, ask first by opening an issue. Parts of the audio were made with AI tools and with the sources listed above, whose own terms also apply.
 - `suno-prompts.md`: free to use, change and share, with credit to UncleBrus.
+
+## Sound credits
+
+The trench scene uses these recordings, cut, layered and placed around the head. Most were collected in [CC-Sounds](https://github.com/Fris0uman/CDDA-Soundpacks).
+
+| Sound | Author | License |
+|---|---|---|
+| Explosions | [unfa](https://freesound.org/people/unfa/sounds/352143/) | CC0 1.0 |
+| Explosion crack | [bmlake](https://freesound.org/people/bmlake/sounds/251617/) | CC BY 3.0 |
+| M1 Garand | [battlestar10](https://soundbible.com/1666-M1-Garand-Gunfire.html) | CC BY 3.0 |
+| Rifle shot in the machine gun bursts | [Mike Koenig](https://soundbible.com/1998-Gun-Fire.html) | CC BY 3.0 |
+| Outdoor rifle shots, rifle bolt | DoctorBoomstick, via CC-Sounds | CC BY 4.0 |
+| Brass casings | [FST180081](https://freesound.org/people/FST180081/sounds/441809/) | CC BY 4.0 |
+| Steps in mud | duckduckpony ([1](https://freesound.org/s/204017/), [2](https://freesound.org/s/204035/), [3](https://freesound.org/s/204034/), [4](https://freesound.org/s/204033/), [5](https://freesound.org/s/204032/)) | CC BY |
+| Steps on dirt, falling earth | [nuFF3](https://freesound.org/s/477396/) | CC BY |
+| Falling gravel | [ali-6868](https://freesound.org/s/384880/) | CC0 1.0 |
+| Heavy breathing | [klankbeeld](https://freesound.org/people/klankbeeld/sounds/181954/) | CC BY 4.0 |
+| Distant screams | [tim.kahn](https://freesound.org/people/tim.kahn/sounds/631835/) | CC BY 4.0 |
+| Grunts | [micahlg](https://freesound.org/people/micahlg/sounds/413181/) | CC0 1.0 |
+
+The tanks and planes are AI-generated sound effects, the soldiers' lines are spoken by the open Kokoro voice model, and the shell whistles, bullet cracks and ringing ears are synthesized.
