@@ -16,6 +16,18 @@ The project is open and free. You need headphones or earbuds and a browser; noth
 
 Results from many different ears and headphones help most, especially for front, back and above.
 
+## Five tabs
+
+| Tab | What is there |
+|---|---|
+| Test | The opening test and its parts: conversation, movement, body, clock, through the skull, ten points |
+| Scenes | Situations around you, two whole songs, the trench and horror |
+| Stage | Twelve shows in front of you |
+| Mix | The mixing desk |
+| Prompts | Suno prompts to copy |
+
+Every tab works the same way: the picture, a list to pick from, and one player at the bottom.
+
 ## What it does
 
 - A conversation from eight directions around you
@@ -34,11 +46,11 @@ Results from many different ears and headphones help most, especially for front,
 - Suno prompts: seven prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song
 - A mixing desk for sound engineers: the seven songs made from the Suno prompts, each split into its tracks, or up to six audio files of your own, which never leave your device. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, and save your mix as WAV
 
-Every player has a position slider and buttons to go back or forward 10 seconds.
+The player has a position slider and buttons to go back or forward 10 seconds.
 
 > The horror scene closes in on you with sharp strings, goes completely silent and then plays a sudden loud sound. The trench scene is a battlefield with gunfire, explosions and shouting: start at a low volume.
 
-Tap any point, direction or clock mark to hear it.
+Tap any point, direction or clock mark to hear it. Changing the tab stops the sound.
 
 ## Make your own 360 song
 
