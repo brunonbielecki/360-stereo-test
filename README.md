@@ -36,7 +36,7 @@ Results from many different ears and headphones help most, especially for front,
 
 Every player has a position slider and buttons to go back or forward 10 seconds.
 
-> The horror scene goes completely silent and then plays a sudden loud sound. The trench scene is a battlefield with gunfire, explosions and shouting: start at a low volume.
+> The horror scene closes in on you with sharp strings, goes completely silent and then plays a sudden loud sound. The trench scene is a battlefield with gunfire, explosions and shouting: start at a low volume.
 
 Tap any point, direction or clock mark to hear it.
 
@@ -51,7 +51,8 @@ Tap any point, direction or clock mark to hear it.
 | `index.html` | English page |
 | `1-conversation.mp3` to `6-ten-points.mp3` | English audio, 5:33, one file per chapter |
 | `people-en.mp3` | Crowd and family table scenes |
-| `places-en.mp3` | City, concert hall, traffic, dog and cyclist, running child and horror scenes |
+| `places-en.mp3` | City, concert hall, traffic, dog and cyclist and running child scenes |
+| `horror-en.mp3` | Horror scene |
 | `concert-en.mp3` | Live concert scene |
 | `forest-en.mp3` | Forest scene |
 | `trench-en.mp3` | Trench scene |
@@ -90,6 +91,7 @@ Each sound is filtered with measured head-related transfer functions, then mixed
 - Band scene: original composition, played with instrument samples from GeneralUser GS by S. Christian Collins
 - "Turn Around Slowly": UncleBrus, made with Suno, placed around the listener from its separate tracks
 - "Keep It Running": UncleBrus, made with Suno; the 360 effects are added on top of the finished song
+- Horror scene music: original cue by UncleBrus, sharp string strokes from real recordings (VSCO 2 Community Edition by Versilian Studios, CC0) over a dark string bed made with Suno
 - Songs on the mixing desk: UncleBrus, made with Suno from the prompts on the page, split into tracks with the open BS-Roformer SW model by jarredou
 - Voices and most sound effects: generated with ElevenLabs through Magnific
 - Shows in front of the stage: generated with ElevenLabs through Magnific and with Google Gemini, then placed around the listener musician by musician
@@ -130,3 +132,11 @@ The trench scene is built from real recordings, cut, layered and placed around t
 | Rifle bolt | DoctorBoomstick, via [CC-Sounds](https://github.com/Fris0uman/CDDA-Soundpacks) | CC BY 4.0 |
 
 Bullet cracks and ringing ears are synthesized.
+
+The horror scene uses these recordings:
+
+| Sound | Author | License |
+|---|---|---|
+| Footsteps on a creaking wooden floor: [480670](https://freesound.org/s/480670/) | craigsmith | CC0 1.0 |
+| Heavy breathing: [482827](https://freesound.org/s/482827/) | craigsmith | CC0 1.0 |
+| Creaking door: [553251](https://freesound.org/s/553251/) | NachtmahrTV | CC0 1.0 |
