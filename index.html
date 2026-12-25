@@ -3,7 +3,7 @@
 <title>360 Stereo Test</title>
 <meta name="description" content="A 360-degree headphone test: voices, footsteps, a bicycle, a storm, birds, a cricket and a clock move around, above, below and through your head.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://brunonbielecki.github.io/360-stereo-test/"><meta property="og:title" content="360 Stereo Test"><meta property="og:description" content="A 360-degree headphone test: voices, footsteps, a bicycle, a storm, birds, a cricket and a clock move around, above, below and through your head."><meta property="og:image" content="https://brunonbielecki.github.io/360-stereo-test/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="1200"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Zilla+Slab:wght@700&display=swap"><meta name="theme-color" content="#1e080d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Zilla+Slab:wght@700&display=swap"><meta name="theme-color" content="#ffffff">
 <style>
 :root{color-scheme:dark;--bg:#1e080d;--pan:#2c0e15;--pan2:#3d1620;--line:#4b1f29;--deep:#29080e;--bone:#f1e6d0;--shade:#cdb995;--ink:#fbf3e4;--soft:#dcbfb0;--hot:#ffd43b;--dark:#29080e;--out:cubic-bezier(.23,1,.32,1);--io:cubic-bezier(.77,0,.175,1);--top:64px;--dock:92px;--gut:max(24px,4vw)}
 *{box-sizing:border-box;min-width:0}
@@ -22,11 +22,11 @@ button:disabled{cursor:wait}
 input[type=range]{accent-color:var(--hot);cursor:pointer;margin:0}
 
 /* gora: nazwa i piec zakladek */
-.top{position:sticky;top:0;z-index:6;height:calc(var(--top) + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) var(--gut) 0;display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--bg);border-bottom:1px solid var(--line)}
-.top h1{font-size:23px;line-height:1;white-space:nowrap}.top h1 a{color:var(--ink);text-decoration:none}
+.top{position:sticky;top:0;z-index:6;height:calc(var(--top) + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) var(--gut) 0;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;color:var(--dark);box-shadow:0 2px 10px rgba(0,0,0,.35)}.top :focus-visible{outline-color:var(--dark)}
+.top h1{font-size:23px;line-height:1;white-space:nowrap}.top h1 a{color:var(--dark);text-decoration:none}
 .tabs{position:relative;font-weight:600;font-size:17px}
 .tabs div{display:flex;gap:4px}
-.tabs a,.tabs span{display:grid;place-items:center;min-height:44px;padding:0 18px;border-radius:22px;color:var(--soft);text-decoration:none;white-space:nowrap;-webkit-user-select:none;user-select:none}
+.tabs a,.tabs span{display:grid;place-items:center;min-height:44px;padding:0 18px;border-radius:22px;color:#5c2f36;text-decoration:none;white-space:nowrap;-webkit-user-select:none;user-select:none}
 .tabs a{transition:transform .16s var(--out),color .15s ease}.tabs a:active{transform:scale(.97)}
 .tabs .lit{position:absolute;inset:0;pointer-events:none;background:var(--hot);clip-path:inset(0 100% 0 0 round 22px)}
 .tabs .lit.go{transition:clip-path .22s var(--out)}.tabs .lit span{color:var(--dark)}
@@ -103,7 +103,7 @@ g.pt{cursor:pointer}g.pt.on text{fill:var(--hot)}
 footer{max-width:1240px;margin:0 auto;padding:22px var(--gut) 34px;border-top:1px solid var(--line);color:var(--soft);font-size:15.5px}
 
 @media (hover:hover) and (pointer:fine){
-.tabs a:hover{color:var(--ink)}
+.tabs a:hover{color:#000}
 .play button:not(.on):not(:disabled):hover,#ds button:not(.on):hover,#mt7>button:not(.on):hover,#rose button:not(.on):hover{background:var(--pan2)}
 .chips button:not(.on):hover,.bt:not(.big):not(.ok):hover,#cp .ps button:hover,.tr button:not(.go):hover,#cs .ms:not(.on):hover,#lap:not(.on):hover,#krun:not(.on):hover{background:#54222e}
 .tr button.go:hover,#mx .bt.big:hover{background:#ffe069}
@@ -122,9 +122,9 @@ footer{max-width:1240px;margin:0 auto;padding:22px var(--gut) 34px;border-top:1p
 #dp7{margin:8px calc(var(--gut)*-1) 0;justify-content:flex-start}
 #rose button{min-height:64px}
 .dock{grid-template-columns:1fr;gap:0;align-content:center}#tt{display:none}
-.tr{flex-wrap:wrap;gap:2px 8px;justify-content:center}.tr input{order:-2;flex:1 1 60%;margin:0;height:36px}.tr output{order:-1;width:6.4em}.tr button{min-width:64px}
+.tr{flex-wrap:wrap;gap:2px 8px;justify-content:center}.tr input{order:-2;flex:1 1 calc(100% - 8.5em);margin:0;height:36px}.tr output{order:-1;width:6.4em}.tr button{min-width:64px}
 #v-test .pic{--h:min(28dvh,300px)}html{scroll-padding-top:calc(var(--top) + 28dvh + 80px)}#v-prompts .pic{position:static;border:0;--h:40dvh}
-#v-prompts .split{display:flex;flex-direction:column}#v-prompts .pic{display:contents}#ma{max-height:34dvh}#mpz{order:1}#mt7{order:2;width:100%;margin-top:14px}#ml{order:3}
+#v-prompts .split{display:flex;flex-direction:column}#v-prompts .pic{display:contents}#v-prompts .cap{width:100%}#ma{max-height:34dvh}#mpz{order:1}#mt7{order:2;width:100%;margin-top:14px}#ml{order:3}
 #cs .nm{font-size:12.5px}#cs .nm svg{width:30px;height:30px}#cs{gap:2px;padding:8px 4px}#cs output{font-size:12.5px}#cs .fw{gap:3px}
 #cp .kg{gap:8px 16px}
 }
