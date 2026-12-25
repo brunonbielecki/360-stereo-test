@@ -21,7 +21,7 @@ Results from many different ears and headphones help most, especially for front,
 | Tab | What is there |
 |---|---|
 | Test | The opening test and its parts: conversation, movement, body, clock, through the skull, ten points |
-| Scenes | Situations around you, two whole songs, the trench and horror |
+| Scenes | Situations around you, three whole songs, the trench and horror |
 | Stage | Twelve shows in front of you |
 | Mix | The mixing desk |
 | Prompts | Suno prompts to copy |
@@ -39,12 +39,13 @@ Every tab works the same way: the picture, a list to pick from, and one player a
 - Sounds that enter one ear, cross the skull and leave through the other
 - A whole song, "Turn Around Slowly", with a baritone on your right, a falsetto on your left, drums and bass in front, and the rest of the band circling your head
 - A whole techno track, "Keep It Running": the music stays in front, and in nine transitions extra effects run around your head, with a rising sweep before the last big drop
+- A whole instrumental house track, "Full Room": the music stays still and eleven transitions circle your head
 - Eleven situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, a forest with an owl, a woodpecker and a herd of bison, concert hall, crowd, a live concert in front of the main stage, family table, a Second World War trench and horror
 - A child who runs and shouts around the clock
 - In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera and a church organ
 - Ten points on the skull, each at 40, 80 and 120 cm
-- Suno prompts: seven prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song
-- A mixing desk for sound engineers: the seven songs made from the Suno prompts, each split into its tracks, or up to six audio files of your own, which never leave your device. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, stop every track where it is with "Hold all here", and save your mix as WAV
+- Suno prompts: eight prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song
+- A mixing desk for sound engineers: eight songs made from the Suno prompts, each split into its tracks. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, stop every track where it is with "Hold all here", and save your mix as WAV
 
 The player has a position slider and buttons to go back or forward 10 seconds.
 
@@ -54,7 +55,7 @@ Tap any point, direction or clock mark to hear it. Changing the tab stops the so
 
 ## Make your own 360 song
 
-[Seven Suno prompts](suno-prompts.md) for jazz, house, R&B, techno, electronic and drum & bass, ready to copy. One of them is the prompt behind "Keep It Running", the techno track on the page.
+[Eight Suno prompts](suno-prompts.md) for jazz, house, R&B, techno, electronic and drum & bass, ready to copy. One of them is the prompt behind "Keep It Running", the techno track on the page.
 
 ## Files
 
@@ -70,7 +71,8 @@ Tap any point, direction or clock mark to hear it. Changing the tab stops the so
 | `trench-en.mp3` | Trench scene |
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
 | `keep-en.mp3` | Keep It Running, the whole track with 360 effects in the transitions |
-| `desk-*.mp3` | Tracks for the mixing desk, loops of about 45 seconds |
+| `full-en.mp3` | Full Room, the whole instrumental with 360 effects in the transitions |
+| `desk-*.mp3` | Tracks for the mixing desk, loops of 30 to 46 seconds |
 | `stage-*.mp3` | The twelve shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
 | `suno-prompts.md` | Suno prompts for 360 test songs |

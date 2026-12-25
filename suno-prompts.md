@@ -1,6 +1,6 @@
 # Suno prompts for 360 tests
 
-Seven song prompts for [Suno](https://suno.com) in six genres. Each one is written so that its parts are easy to move around the listener's head later.
+Eight song prompts for [Suno](https://suno.com) in six genres. Each one is written so that its parts are easy to move around the listener's head later.
 
 **How to use them:** open Suno, choose the Advanced tab, then copy the styles, excluded styles and settings. Write your own lyrics, or let Suno write them.
 
@@ -12,6 +12,7 @@ New here? Start with **Compass**: the voice names a direction, so you hear at on
 |---|---|---|
 | Jazz | [Corner Table](#jazz-corner-table) | 132 |
 | House | [Walk Around Me](#house-walk-around-me) | 124 |
+| House | [Full Room](#house-full-room) | 126 |
 | R&B | [Either Side of You](#rb-either-side-of-you) | 88 |
 | Techno | [Compass](#techno-compass) | 132 |
 | Techno | [Keep It Running](#techno-keep-it-running) | 132 |
@@ -170,6 +171,24 @@ crowd, audience, applause, mono, narrow stereo, lo-fi, choir, humming, moaning, 
 ```
 
 **Settings:** Weirdness 40, Style Influence 85, Variety Off, Vocal Gender off, Duration 3:30
+
+## House: Full Room
+
+Instrumental. The music stands still and only the transitions circle the head. Leave the lyrics empty.
+
+**Styles**
+
+```text
+Instrumental club house, full peak-time party anthem, strict 126 BPM, tight steady groove from the very first beat, huge punchy four-on-the-floor kick, massive deep rolling bassline with sliding sub bass transitions, kick and bass centered, big layered claps, congas and low toms driving the rhythm, catchy bouncing plucked synth riff, fat house chord stabs, warm organ bass layer, big synth hook, energetic drops with full bass, short breakdowns, wide stereo synths and echoes flying left and right, rich full arrangement, professional studio production, loud polished club master
+```
+
+**Exclude styles**
+
+```text
+minimal, sparse, hi-hats, open hats, closed hats, shaker, cymbals, ride, crash, tambourine, white noise, noise sweeps, noise risers, hiss, slow intro, fade in, tempo change, off-grid drums, vocals, singing, voice, vocal chops, choir, humming, strings, orchestra, guitar, crowd, applause, live recording, lo-fi, thin bass, narrow stereo
+```
+
+**Settings:** Weirdness 30, Style Influence 85, Variety Off, Vocal Gender off, Duration 5:00
 
 ## License
 
