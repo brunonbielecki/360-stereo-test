@@ -102,21 +102,28 @@ Each sound is filtered with measured head-related transfer functions, then mixed
 
 ## Sound credits
 
-The trench scene uses these recordings, cut, layered and placed around the head. Most were collected in [CC-Sounds](https://github.com/Fris0uman/CDDA-Soundpacks).
+The trench scene is built from real recordings, cut, layered and placed around the head. Most come from [Freesound](https://freesound.org).
 
 | Sound | Author | License |
 |---|---|---|
-| Explosions | [unfa](https://freesound.org/people/unfa/sounds/352143/) | CC0 1.0 |
-| Explosion crack | [bmlake](https://freesound.org/people/bmlake/sounds/251617/) | CC BY 3.0 |
-| M1 Garand | [battlestar10](https://soundbible.com/1666-M1-Garand-Gunfire.html) | CC BY 3.0 |
-| Rifle shot in the machine gun bursts | [Mike Koenig](https://soundbible.com/1998-Gun-Fire.html) | CC BY 3.0 |
-| Outdoor rifle shots, rifle bolt | DoctorBoomstick, via CC-Sounds | CC BY 4.0 |
-| Brass casings | [FST180081](https://freesound.org/people/FST180081/sounds/441809/) | CC BY 4.0 |
-| Steps in mud | duckduckpony ([1](https://freesound.org/s/204017/), [2](https://freesound.org/s/204035/), [3](https://freesound.org/s/204034/), [4](https://freesound.org/s/204033/), [5](https://freesound.org/s/204032/)) | CC BY |
-| Steps on dirt, falling earth | [nuFF3](https://freesound.org/s/477396/) | CC BY |
-| Falling gravel | [ali-6868](https://freesound.org/s/384880/) | CC0 1.0 |
-| Heavy breathing | [klankbeeld](https://freesound.org/people/klankbeeld/sounds/181954/) | CC BY 4.0 |
-| Distant screams | [tim.kahn](https://freesound.org/people/tim.kahn/sounds/631835/) | CC BY 4.0 |
-| Grunts | [micahlg](https://freesound.org/people/micahlg/sounds/413181/) | CC0 1.0 |
+| Spitfires and Messerschmitt Bf 109: [142902](https://freesound.org/s/142902/), [142901](https://freesound.org/s/142901/) | Fight2FlyPhoto | CC BY 3.0 |
+| T-26 tank: [329800](https://freesound.org/s/329800/) | greatmganga | CC0 1.0 |
+| Chieftain tank: [368666](https://freesound.org/s/368666/) | nicStage | CC BY 4.0 |
+| Maxim machine gun: [160771](https://freesound.org/s/160771/) | poissonmort | CC BY 4.0 |
+| Heavy machine gun, gunfire, artillery, bullet: [183656](https://freesound.org/s/183656/), [205588](https://freesound.org/s/205588/), [182822](https://freesound.org/s/182822/), [855248](https://freesound.org/s/855248/) | qubodup | CC0 1.0 |
+| M1 Garand: [386842](https://freesound.org/s/386842/) | nioczkus | CC0 1.0 |
+| Explosions: [262436](https://freesound.org/s/262436/) | The_Sound_Side | CC0 1.0 |
+| Explosions: [352143](https://freesound.org/s/352143/) | unfa | CC0 1.0 |
+| Explosion crack: [251617](https://freesound.org/s/251617/) | bmlake | CC BY 3.0 |
+| Distant front, a military exercise: [64647](https://freesound.org/s/64647/) | juskiddink | CC BY 4.0 |
+| Falling bombs: [479924](https://freesound.org/s/479924/) | craigsmith | CC0 1.0 |
+| Soldier shouts: [800876](https://freesound.org/s/800876/), [800874](https://freesound.org/s/800874/), [814226](https://freesound.org/s/814226/), [814223](https://freesound.org/s/814223/), [800860](https://freesound.org/s/800860/), [800863](https://freesound.org/s/800863/), [800866](https://freesound.org/s/800866/), [800868](https://freesound.org/s/800868/), [800872](https://freesound.org/s/800872/), [814222](https://freesound.org/s/814222/) | TyrantTim | CC0 1.0 |
+| "Go! Go! Go!" and "Move!": [402644](https://freesound.org/s/402644/), [458073](https://freesound.org/s/458073/) | theuncertainman | CC BY 4.0 |
+| Boots in mud: [548384](https://freesound.org/s/548384/) | Nox_Sound | CC0 1.0 |
+| Breathing while running: [456037](https://freesound.org/s/456037/) | florianreichelt | CC0 1.0 |
+| Falling mud: [389455](https://freesound.org/s/389455/) | lzmraul | CC0 1.0 |
+| Falling dirt and gravel: [477396](https://freesound.org/s/477396/), [384880](https://freesound.org/s/384880/) | nuFF3, ali-6868 | CC BY, CC0 1.0 |
+| Brass casings: [441809](https://freesound.org/s/441809/) | FST180081 | CC BY 4.0 |
+| Rifle bolt | DoctorBoomstick, via [CC-Sounds](https://github.com/Fris0uman/CDDA-Soundpacks) | CC BY 4.0 |
 
-The tanks and planes are AI-generated sound effects, the soldiers' lines are spoken by the open Kokoro voice model, and the shell whistles, bullet cracks and ringing ears are synthesized.
+Shell whooshes, bullet cracks and ringing ears are synthesized.
