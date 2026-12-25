@@ -121,8 +121,9 @@ The trench scene is built from real recordings, cut, layered and placed around t
 | Groans and screams: [413181](https://freesound.org/s/413181/), [631835](https://freesound.org/s/631835/) | micahlg, tim.kahn | CC0 1.0, CC BY 4.0 |
 | Soldier shouts: [800876](https://freesound.org/s/800876/), [800874](https://freesound.org/s/800874/), [814226](https://freesound.org/s/814226/), [814223](https://freesound.org/s/814223/), [800860](https://freesound.org/s/800860/), [800863](https://freesound.org/s/800863/), [800866](https://freesound.org/s/800866/), [800868](https://freesound.org/s/800868/), [800872](https://freesound.org/s/800872/), [814222](https://freesound.org/s/814222/) | TyrantTim | CC0 1.0 |
 | "Go! Go! Go!" and "Move!": [402644](https://freesound.org/s/402644/), [458073](https://freesound.org/s/458073/) | theuncertainman | CC BY 4.0 |
-| Boots in mud: [548384](https://freesound.org/s/548384/) | Nox_Sound | CC0 1.0 |
-| Breathing while running: [456037](https://freesound.org/s/456037/) | florianreichelt | CC0 1.0 |
+| Heavy boots: [556002](https://freesound.org/s/556002/), [548384](https://freesound.org/s/548384/) | Nox_Sound | CC0 1.0 |
+| Soldier's gear: [478382](https://freesound.org/s/478382/) | elonen | CC0 1.0 |
+| Heavy breathing: [181954](https://freesound.org/s/181954/) | klankbeeld | CC BY 4.0 |
 | Falling mud: [389455](https://freesound.org/s/389455/) | lzmraul | CC0 1.0 |
 | Falling dirt and gravel: [477396](https://freesound.org/s/477396/), [384880](https://freesound.org/s/384880/) | nuFF3, ali-6868 | CC BY, CC0 1.0 |
 | Brass casings: [441809](https://freesound.org/s/441809/) | FST180081 | CC BY 4.0 |
