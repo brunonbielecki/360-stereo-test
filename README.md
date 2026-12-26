@@ -23,7 +23,7 @@ Results from many different ears and headphones help most, especially for front,
 | Test | The opening test and its parts: conversation, movement, body, clock, through the skull, ten points |
 | Scenes | Situations around you, three whole songs, the trench and horror |
 | Stage | Twelve shows in front of you |
-| Mix | The mixing desk |
+| Mixer | The mixing desk: eight songs, every instrument movable |
 | Prompts | Suno prompts to copy |
 
 Every tab works the same way: the picture, a list to pick from, and one player at the bottom.
@@ -76,6 +76,7 @@ Tap any point, direction or clock mark to hear it. Changing the tab stops the so
 | `stage-*.mp3` | The twelve shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
 | `suno-prompts.md` | Suno prompts for 360 test songs |
+| `version.txt` | Number of the current version; an open page checks it and reloads itself |
 | `cover.jpg` | Cover image |
 
 The page is a single HTML file with no build step. It loads its audio with `fetch`, so open it through a web server, not by double-clicking the file. To run it locally:
