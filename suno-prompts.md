@@ -1,6 +1,6 @@
 # Suno prompts for 360 tests
 
-Eight song prompts for [Suno](https://suno.com) in six genres. Each one is written so that its parts are easy to move around the listener's head later.
+Fifteen song prompts for [Suno](https://suno.com) in eight genres. Each one is written so that its parts are easy to move around the listener's head later.
 
 **How to use them:** open Suno, choose the Advanced tab, then copy the styles, excluded styles and settings. Write your own lyrics, or let Suno write them.
 
@@ -13,6 +13,13 @@ New here? Start with **Compass**: the voice names a direction, so you hear at on
 | Jazz | [Corner Table](#jazz-corner-table) | 132 |
 | House | [Walk Around Me](#house-walk-around-me) | 124 |
 | House | [Full Room](#house-full-room) | 126 |
+| Orchestral | [Awakening of the Stars](#orchestral-awakening-of-the-stars) | 109 |
+| Drum & bass | [I Dance For Me](#drum--bass-i-dance-for-me) | 174 |
+| Techno jazz | [Loop Theory](#techno-jazz-loop-theory) | 175 |
+| Techno jazz | [Concrete Trumpet](#techno-jazz-concrete-trumpet) | 174 |
+| Techno jazz | [Tremor](#techno-jazz-tremor) | 88 |
+| Techno jazz | [Last Resonance](#techno-jazz-last-resonance) | 173 |
+| Techno jazz | [Clarinet Loop](#techno-jazz-clarinet-loop) | 130 |
 | R&B | [Either Side of You](#rb-either-side-of-you) | 88 |
 | Techno | [Compass](#techno-compass) | 132 |
 | Techno | [Keep It Running](#techno-keep-it-running) | 132 |
@@ -189,6 +196,120 @@ minimal, sparse, hi-hats, open hats, closed hats, shaker, cymbals, ride, crash, 
 ```
 
 **Settings:** Weirdness 30, Style Influence 85, Variety Off, Vocal Gender off, Duration 5:00
+
+## Orchestral: Awakening of the Stars
+
+The overture of the album The Last Star. The orchestra stays in front of you and eight transitions circle your head.
+
+**Styles**
+
+```text
+Orchestral space opera overture, 90 BPM rising to 110 with a slow, continuous crescendo; instrumental. Pristine studio sound, wide panned orchestra, deep sub bass, cinematic dynamic range, Hollywood scoring-stage reverb, hi-fi mastering. In D minor, a soft low synth drone and distant solo French horn open; harp and celesta shimmer as woodwinds enter, then full brass carries a heroic theme built around a rising perfect fifth, surging into timpani and cymbals.
+```
+
+**Exclude styles**
+
+```text
+vocals, lyrics, no strings
+```
+
+**Settings:** Weirdness 10, Style Influence 85, Duration 3:19
+
+## Drum & bass: I Dance For Me
+
+The club mix. Drums, bass and the singer stay in front of you, and ten transitions circle your head.
+
+**Styles**
+
+```text
+Balearic Liquid Drum and Bass; DJ-friendly drum-only intro into a slow filter build, dry zero-reverb mix with wide stereo ping-pong delay and auto-pan; detuned marimba arpeggio lead, deep rolling Reese bass, heavy 40Hz sub, minimal synths and punchy drums; low dark-register raspy female lead with intimate, defiant clipped staccato chants, vocal chops and stutter FX on the drop; driving 174 BPM.
+```
+
+**Settings:** Duration 3:57
+
+## Techno jazz: Loop Theory
+
+From the Floor Hum EP: one saxophone line that never changes. Ten transitions circle your head.
+
+**Styles**
+
+```text
+Techno jazz, neurofunk-tinged drum and bass, instrumental; hard 174 BPM rolling breakbeat with snappy snare; a single repeating tenor saxophone phrase, one short line in the same notes as a techno sequence; dark industrial warehouse atmosphere, tension and release, and enormous sub bass drops with very low 30 Hz hits and long decaying 808-style sub tails; DJ-friendly intro and outro.
+```
+
+**Exclude styles**
+
+```text
+vocals, voice, singing, choir, humming, vocal chops, vocal samples, spoken word, rap, sighing, moaning
+```
+
+**Settings:** Duration 3:43
+
+## Techno jazz: Concrete Trumpet
+
+The extra mix from the Floor Hum EP: a muted trumpet over jungle breaks. Ten transitions circle your head.
+
+**Styles**
+
+```text
+Techno jazz fused with jungle drum and bass; very wide immersive stereo with ping-pong trumpet delay, slow sweeping auto-pan, deep dub echo and long dark reverb tails; one unchanged looping muted trumpet line, wide panned hi-hats and chopped Amen breaks, centered ultra-deep sub with rolling 30–35 Hz hits and mono-solid low end; 170 BPM, clean punchy mix, DJ-friendly intro and outro; instrumental.
+```
+
+**Exclude styles**
+
+```text
+vocals, voice, singing, choir, humming, vocal chops, vocal samples, spoken word, rap, sighing, moaning
+```
+
+**Settings:** Duration 4:10
+
+## Techno jazz: Tremor
+
+From the Floor Hum EP: a slow half-time beat with very deep bass. Eight transitions circle your head.
+
+**Styles**
+
+```text
+Techno jazz fused with half-time drum and bass, 87 BPM half-time feel; one electric piano and baritone sax locked in an unchanging unison loop, sparse 30 Hz sub hits with long sine tails, slow heavy snare on beat three, shuffling jazz ride; spacious, dark minimal club mix with DJ-friendly intro and outro.
+```
+
+**Exclude styles**
+
+```text
+vocals, voice, singing, choir, humming, vocal chops, vocal samples, spoken word, rap, sighing, moaning
+```
+
+**Settings:** Duration 3:39
+
+## Techno jazz: Last Resonance
+
+The last track of the first Floor Hum EP: a calm Rhodes line that grows into a heavy drop. Eleven transitions circle your head.
+
+**Styles**
+
+```text
+Techno jazz, deep drum and bass: calm ambient Rhodes and upright bass intro, gradually building into a heavy rolling 174 BPM drop; the same sparse Rhodes and bass line loops unchanged, deep 30–40 Hz sub hits, brushed jazz texture, extended hypnotic DJ-friendly outro.
+```
+
+**Exclude styles**
+
+```text
+vocals, voice, singing, choir, humming, vocal chops, vocal samples, spoken word, rap, sighing, moaning
+```
+
+**Settings:** Duration 4:32
+
+## Techno jazz: Clarinet Loop
+
+From the Floor Hum EP: one bass clarinet phrase over a very deep bass. Eleven transitions circle your head.
+
+**Styles**
+
+```text
+Deep techno jazz, driving 128 BPM four-on-the-floor kick with shuffled brushed hi-hats; huge sub bass drop with very low 30 Hz hits and long decaying 808-style sub tails that dominate the mix and snap the stereo image to centre, returning identically at 0:55 and 2:22 after lighter sections; airy, open jazz parts and solid, clean low end, DJ-friendly intro and outro; instrumental; a single repeating bass clarinet phrase, one short line in the same notes as a techno sequence, never changing, and walking upright bass in the lighter sections; dark late-night club atmosphere with tension and release.
+```
+
+**Settings:** Duration 4:03
 
 ## License
 

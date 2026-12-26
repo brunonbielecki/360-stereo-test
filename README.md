@@ -21,9 +21,9 @@ Results from many different ears and headphones help most, especially for front,
 | Tab | What is there |
 |---|---|
 | Test | The opening test and its parts: conversation, movement, body, clock, through the skull, ten points |
-| Scenes | Situations around you, three whole songs, the trench and horror |
+| Scenes | Situations around you, ten whole songs, the trench and horror |
 | Stage | Twelve shows in front of you |
-| Mixer | The mixing desk: eight songs, every instrument movable |
+| Mixer | The mixing desk: fifteen songs, every instrument movable |
 | Prompts | Suno prompts to copy |
 
 Every tab works the same way: the picture, a list to pick from, and one player at the bottom.
@@ -40,12 +40,13 @@ Every tab works the same way: the picture, a list to pick from, and one player a
 - A whole song, "Turn Around Slowly", with a baritone on your right, a falsetto on your left, drums and bass in front, and the rest of the band circling your head
 - A whole techno track, "Keep It Running": the music stays in front, and in nine transitions extra effects run around your head, with a rising sweep before the last big drop
 - A whole instrumental house track, "Full Room": the music stays still and eleven transitions circle your head
+- Seven whole UncleBrus tracks in 360: the overture "Awakening of the Stars" from the album The Last Star, "I Dance For Me", and the Floor Hum EP (Loop Theory, Concrete Trumpet, Tremor, Last Resonance, Clarinet Loop). The music stays still and only the transitions move
 - Eleven situations around you, each with a live view from above: the middle of a live band, city, mother and child in traffic, dog and cyclist, a forest with an owl, a woodpecker and a herd of bison, concert hall, crowd, a live concert in front of the main stage, family table, a Second World War trench and horror
 - A child who runs and shouts around the clock
 - In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera and a church organ
 - Ten points on the skull, each at 40, 80 and 120 cm
-- Suno prompts: eight prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song. Drag a part in the picture, or send your layout over from the mixer, and the text of the prompt changes with it. Press play to hear the song in your layout and download it as MP3
-- A mixing desk for sound engineers: eight songs made from the Suno prompts, each split into its tracks. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, stop every track where it is with "Hold all here", switch the big room on or off, and save your mix as MP3 or WAV
+- Suno prompts: fifteen prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song. Drag a part in the picture, or send your layout over from the mixer, and the text of the prompt changes with it. Press play to hear the song in your layout and download it as MP3
+- A mixing desk for sound engineers: fifteen songs, each split into its tracks. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, stop every track where it is with "Hold all here", switch the big room on or off, and save your mix as MP3 or WAV
 
 The player has a position slider and buttons to go back or forward 10 seconds.
 
@@ -55,7 +56,7 @@ Tap any point, direction or clock mark to hear it. Changing the tab stops the so
 
 ## Make your own 360 song
 
-[Eight Suno prompts](suno-prompts.md) for jazz, house, R&B, techno, electronic and drum & bass, ready to copy. One of them is the prompt behind "Keep It Running", the techno track on the page.
+[Fifteen Suno prompts](suno-prompts.md) for jazz, house, R&B, techno, electronic, drum & bass, techno jazz and orchestra, ready to copy. One of them is the prompt behind "Keep It Running", the techno track on the page.
 
 ## Files
 
@@ -72,6 +73,7 @@ Tap any point, direction or clock mark to hear it. Changing the tab stops the so
 | `turn-en.mp3` | Turn Around Slowly, the whole song in 360 |
 | `keep-en.mp3` | Keep It Running, the whole track with 360 effects in the transitions |
 | `full-en.mp3` | Full Room, the whole instrumental with 360 effects in the transitions |
+| `stars-en.mp3`, `dance-en.mp3`, `loop-en.mp3`, `trumpet-en.mp3`, `tremor-en.mp3`, `last-en.mp3`, `clar-en.mp3` | The seven UncleBrus tracks with 360 effects in the transitions |
 | `desk-*.mp3` | Tracks for the mixing desk, loops of 30 to 46 seconds |
 | `stage-*.mp3` | The twelve shows in front of the stage, one file per show |
 | `band.mp3` | Inside the band scene, no words |
