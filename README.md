@@ -44,8 +44,8 @@ Every tab works the same way: the picture, a list to pick from, and one player a
 - A child who runs and shouts around the clock
 - In front of the stage: you sit still while others perform. Twelve shows, each with a live view of the stage and the sound: a singer with a guitar, a solo pianist, jazz and rock in a pub, a gospel choir in a church, a symphony orchestra, a theatre play with walking actors, a Scottish Highland band, an a cappella quartet, a Christmas carol, opera and a church organ
 - Ten points on the skull, each at 40, 80 and 120 cm
-- Suno prompts: eight prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song. Drag a part in the picture, or send your layout over from the mixer, and the text of the prompt changes with it. Press play to hear the song in your layout
-- A mixing desk for sound engineers: eight songs made from the Suno prompts, each split into its tracks. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, stop every track where it is with "Hold all here", and save your mix as WAV
+- Suno prompts: eight prompts for your own 360 song, with a copy button for each field and one for everything, each with an animation that shows where each part sits around the head, at the speed of the song. Drag a part in the picture, or send your layout over from the mixer, and the text of the prompt changes with it. Press play to hear the song in your layout and download it as MP3
+- A mixing desk for sound engineers: eight songs made from the Suno prompts, each split into its tracks. Drag each track around the head, use the faders, mute, solo, tone, reverb and spin, stop every track where it is with "Hold all here", switch the big room on or off, and save your mix as MP3 or WAV
 
 The player has a position slider and buttons to go back or forward 10 seconds.
 
@@ -77,6 +77,7 @@ Tap any point, direction or clock mark to hear it. Changing the tab stops the so
 | `band.mp3` | Inside the band scene, no words |
 | `suno-prompts.md` | Suno prompts for 360 test songs |
 | `version.txt` | Number of the current version; an open page checks it and reloads itself |
+| `lame.js` | MP3 encoder [lamejs](https://github.com/shijinyu/lamejs), LGPL-3.0, loaded only when you download |
 | `cover.jpg` | Cover image |
 
 The page is a single HTML file with no build step. It loads its audio with `fetch`, so open it through a web server, not by double-clicking the file. To run it locally:
